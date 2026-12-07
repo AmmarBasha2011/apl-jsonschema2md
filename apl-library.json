@@ -1,0 +1,20 @@
+{
+  "name": "jsonschema2md",
+  "package": "jsonschema2md",
+  "version": "1.0.0",
+  "title": "مكتبة jsonschema2md — مكتبة jsonschema2md للغة APL للغة APL",
+  "description": "مكتبة jsonschema2md للغة APL. كلمات عربية للغة APL تلف حزمة jsonschema2md.",
+  "entry": "jsonschema2md_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonschema2md"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonschema2md"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonschema2md"
+}
