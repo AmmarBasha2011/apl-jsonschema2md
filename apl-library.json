@@ -3,7 +3,7 @@
  "package": "jsonschema2md",
  "version": "1.0.0",
  "title": "مكتبة jsonschema2md للغة APL",
- "description": "مكتبة jsonschema2md للغة APL. كلمات عربية للغة APL تلف حزمة jsonschema2md.",
+ "description": "تحويل مخططات JSON إلى توثيق Markdown بأسماء عربية: قراءة المخططات وملفاتها.",
  "entry": "jsonschema2md_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
